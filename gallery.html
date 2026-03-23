@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>식탁일기 | 오늘의 식탁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>오늘의 식탁</h1>
+        <p>날짜별 요리 기록</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">HOME</a>
+        <a href="recipe.html">나만의 공식</a>
+        <a href="gallery.html" class="active">식탁일기</a>
+    </nav>
+
+    <main class="archive-container">
+        <div class="archive-grid">
+            <div class="archive-item" onclick="showDetail('3-20 봄나물 비빔밥', '파릇한 봄나물을 듬뿍 얹어 쓱쓱 비벼 먹으니 입안 가득 싱그러운 봄이 피어납니다. 지친 일상 속에서 나를 위해 정성껏 차린 이 소박한 한 그릇이 따뜻한 위로와 다정한 응원이 되어주는 고마운 저녁입니다.')">
+                <img src="images/bibimbap.jpg" alt="비빔밥">
+                <div class="overlay"><span>3월 20일 - 봄나물 비빔밥</span></div>
+            </div>
+            
+            <div class="archive-item" onclick="showDetail('3-15 달콤한 샌드위치', '느지막이 일어난 주말 아침, 바삭하게 구운 호밀빵에 부드러운 아보카도와 수란을 얹어 나만의 브런치를 완성했습니다. 따뜻한 커피 한 잔과 곁들이니 평범했던 주말이 특별하고 여유로운 시간으로 물듭니다.')">
+                <img src="images/sandwich.jpg" alt="샌드위치">
+                <div class="overlay"><span>3월 15일 - 달콤한 샌드위치</span></div>
+            </div>
+            
+            <div class="archive-item" onclick="showDetail('3-10 토마토 파스타', '퇴근 후 지친 몸을 이끌고 뚝딱 만들어낸 토마토 파스타. 보글보글 끓어오르는 새콤한 소스 냄새에 하루의 피로가 씻겨 내려갑니다. 나만의 공간에서 맛있는 음식과 함께하는 이 고요한 시간이 참 소중하네요.')">
+                <img src="images/pasta.jpg" alt="파스타">
+                <div class="overlay"><span>3월 10일 - 토마토 파스타</span></div>
+            </div>
+            
+            <div class="archive-item" onclick="showDetail('3-05 아보카도 샐러드', '가볍게 하루를 마무리하고 싶은 날, 신선한 채소와 숲의 버터라 불리는 아보카도를 듬뿍 담아 샐러드를 준비했습니다. 아삭한 식감과 상큼한 드레싱이 무거웠던 몸과 마음을 산뜻하게 비워주는 기분 좋은 한 끼입니다.')">
+                <img src="images/salad.jpg" alt="샐러드">
+                <div class="overlay"><span>3월 5일 - 아보카도 샐러드</span></div>
+            </div>
+        </div>
+    </main>
+
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2 id="modalTitle">메뉴명</h2>
+            <p id="modalComment">소감</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

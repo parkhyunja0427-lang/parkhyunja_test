@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>정성이 담긴 한 그릇, 오늘의 식탁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>오늘의 식탁</h1>
+        <p>정성이 담긴 한 그릇, 오늘의 식탁</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">HOME</a>
+        <a href="recipe.html">나만의 공식</a>
+        <a href="gallery.html">식탁일기</a>
+    </nav>
+
+    <main class="home-container">
+        <h2>오늘의 식탁 : 매일의 기록</h2>
+        <p class="welcome-text">소박하지만 따뜻한 오늘 하루의 기록입니다.</p>
+        
+        <a href="recipe.html#recipe-bibimbap" class="home-recipe-link" title="레시피 공식 보기">
+            <div class="main-photo-box">
+                <img src="images/bibimbap.jpg" alt="대표 요리">
+                <div class="photo-info">
+                    <p id="today-date"></p>
+                    <h3>봄나물 비빔밥</h3>
+                    <p class="click-hint">클릭하여 나만의 공식 보기</p>
+                </div>
+            </div>
+        </a>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
